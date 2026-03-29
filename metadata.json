@@ -1,0 +1,7 @@
+{
+  "name": "Dr. Shreya's OrthDentSpa",
+  "description": "Premium dental clinic in Indore specializing in advanced orthodontic care, braces, and aligners.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
